@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculdade Exemplo</title>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        header, nav, main, footer {
+            padding: 20px;
+        }
+        header {
+            background: #004080;
+            color: white;
+        }
+        nav {
+            background: #0066cc;
+        }
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+        }
+        .banner {
+            background: gray;
+            height: 200px;
+            text-align: center;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        section {
+            margin: 20px 0;
+            background: white;
+            padding: 15px;
+            border: 1px solid #ddd;
+        }
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+        }
+    </style>
+    <meta name="description" content="Nossa faculdade vai te surpreender com a qualidade de ensino">
+</head>
+<body>
+
+<header>
+    <h1>Faculdade Exemplo</h1>
+    <p>Transformando conhecimento em futuro</p>
+    <!-- Comentário 1 (SEO): Ausência de meta description prejudica a indexação e o CTR nos buscadores -->
+</header>
+
+<nav>
+    <a href="index.html">Página inicial da Faculdade Exemplo</a>
+    <a href="cursos.html">Conheça nossos cursos de ensino superior</a>
+    <a href="sobre.html">Nossa historia e missao</a>
+    <a href="contato.html">Entre em contato</a>
+    <!-- Comentário 2 (SEO): Links usam âncoras genéricas; textos âncora otimizados ajudam no ranqueamento -->
+</nav>
+
+<div class="banner">
+    <h2>Bem-vindo à nossa instituição</h2>
+</div>
+
+<main>
+    <section>
+        <h2>Quem Somos</h2>
+        <p>A Faculdade Exemplo é uma instituição de ensino superior comprometida com a formação de profissionais prontos para o mercado de trabalho. </p>
+        <p>osso foco é a graduação e a pós-graduação, oferecendo cursos universitários de alta qualidade que transformam a vida de nossos alunos e os preparam para uma carreira de sucesso.</p>
+        <!-- Comentário 3 (SEO): Conteúdo não possui palavras-chave estratégicas relacionadas a "faculdade" e "ensino superior" -->
+    </section>
+
+    <section>
+    <h2>Nossos Cursos</h2>
+        <ul>
+            <li><a href="administracao.html">Administração</a></li>
+            <li><a href="ciencia-da-computacao.html">Ciência da Computação</a></li>
+            <li><a href="direito.html">Direito</a></li>
+            <li><a href="engenharia-civil.html">Engenharia Civil</a></li>
+            <li><a href="medicina.html">Medicina</a></li>
+        </ul>
+        <!-- Comentário 4 (SEO): Lista de cursos não possui links internos, reduzindo a interligação e relevância interna -->
+    </section>
+
+    <section>
+        <h2>Infraestrutura</h2>
+        <img src="campus.jpeg" width="300" height="300" alt="Foto do campus da Faculdade Exemplo com prédios, áreas verdes e alunos caminhando.">
+        <p>Nosso campus conta com biblioteca, laboratórios modernos e áreas de convivência.</p>
+        <p>Estamos sempre investindo em tecnologia e inovação.</p>
+        <!-- Comentário 5 (SEO): Imagem sem atributo alt não contribui para SEO em buscas por imagens -->
+    </section>
+
+    <section>
+        <h2>Corpo Docente</h2>
+        <p>Contamos com um corpo docente de excelência, composto por mestres e doutores com vasta experiência em suas áreas de atuação.</p>
+        <p>Nossos professores são especialistas em engenharia, tecnologia, saúde e direito, garantindo um ensino superior de qualidade e focado nas demandas do mercado.</p>
+        <!-- Comentário 6 (SEO): Não há conteúdo rico em palavras-chave sobre especializações ou áreas de pesquisa -->
+    </section>
+
+    <section itemscope itemtype="https://schema.org/NewsArticle">
+        <h2 >Notícias Recentes</h2>
+        <article>
+            <h3 itemprop="headline">Semana Acadêmica 2025</h3>
+            <p itemprop="description">A Faculdade Exemplo realizou sua tradicional Semana Acadêmica com palestras e workshops.</p>
+        </article>
+        <article>
+            <h3 itemprop="headline">Parceria Internacional</h3>
+            <p itemprop="description">Firmamos acordo com universidades estrangeiras para intercâmbio de alunos.</p>
+        </article>
+        <!-- Comentário 7 (SEO): Notícias não possuem marcação estruturada (Schema.org) para artigos -->
+    </section>
+
+    <section>
+        <h2>Depoimentos</h2>
+        <blockquote itemscope itemtype="https://schema.org/Review">
+            <p itemprop="reviewBody">"A Faculdade Exemplo mudou minha vida. Hoje atuo em uma grande empresa graças à formação recebida."</p>
+            <footer>- Ex-Aluno</footer>
+        </blockquote>
+        <blockquote>
+            <p itemprop="reviewBody">"Professores qualificados e ótima estrutura. Recomendo a todos."</p>
+            <footer>- Aluna</footer>
+        </blockquote>
+        <!-- Comentário 8 (SEO): Depoimentos não possuem dados estruturados (review schema) para melhorar destaque no Google -->
+    </section>
+
+    <section>
+        <h2>Fale Conosco</h2>
+        <form action="obrigado.html">
+            <label>Nome:</label><br>
+            <input type="text" name="nome"><br><br>
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+            <textarea name="mensagem" rows="5" cols="30"></textarea><br><br>
+            <input type="submit" value="Enviar">
+        </form>
+        <!-- Comentário 9 (SEO): Formulário não possui página de obrigado (thank you page) indexável para rastreamento de conversões -->
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Faculdade Exemplo - Todos os direitos reservados</p>
+
+        <nav>
+            <ul>
+                <li><a href="politica-de-privacidade.html">Política de Privacidade</a></li>
+                <li><a href="termos-de-uso.html">Termos de Uso</a></li>
+                <li><a href="sitemap.xml">Sitemap do Site</a></li>
+            </ul>
+        </nav>
+
+    <p>Endereço: Rua da Educação, 123 - Cidade Exemplo</p>
+    <p>Telefone: (00) 1234-5678</p>
+
+    <nav>
+        <a href="https://www.facebook.com/faculdadeexemplo" target="_blank">Facebook</a>
+        <a href="https://www.instagram.com/faculdadeexemplo" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/school/faculdadeexemplo" target="_blank">LinkedIn</a>
+    </nav>
+    <!-- Comentário 10 (SEO): Rodapé não contém links para sitemap, política de privacidade e redes sociais otimizadas -->
+</footer>
+
+</body>
+</html>
